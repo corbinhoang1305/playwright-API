@@ -1,0 +1,34 @@
+{
+  "name": "Staging",
+  "baseUrl": "https://staging-api.example.com",
+  "apiVersion": "v1",
+  "timeout": 30000,
+  "retries": 2,
+  "parallel": true,
+  "workers": 2,
+  "testData": {
+    "users": [
+      {
+        "email": "staging-admin@example.com",
+        "password": "staging123",
+        "name": "Staging Admin",
+        "role": "admin"
+      },
+      {
+        "email": "staging-user@example.com",
+        "password": "staging123",
+        "name": "Staging User",
+        "role": "user"
+      }
+    ],
+    "products": [
+      {
+        "name": "Staging Product 1",
+        "description": "Staging test product",
+        "price": 149.99,
+        "category": "Clothing",
+        "inStock": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Development",
+  "baseUrl": "https://dev-api.example.com",
+  "apiVersion": "v1",
+  "timeout": 30000,
+  "retries": 3,
+  "parallel": true,
+  "workers": 4,
+  "testData": {
+    "users": [
+      {
+        "email": "dev-admin@example.com",
+        "password": "dev123",
+        "name": "Dev Admin",
+        "role": "admin"
+      },
+      {
+        "email": "dev-user@example.com",
+        "password": "dev123",
+        "name": "Dev User",
+        "role": "user"
+      }
+    ],
+    "products": [
+      {
+        "name": "Dev Product 1",
+        "description": "Development test product",
+        "price": 99.99,
+        "category": "Electronics",
+        "inStock": true
+      }
+    ]
+  }
+}

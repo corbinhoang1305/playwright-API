@@ -1,0 +1,28 @@
+{
+  "name": "Production",
+  "baseUrl": "https://api.example.com",
+  "apiVersion": "v1",
+  "timeout": 60000,
+  "retries": 1,
+  "parallel": false,
+  "workers": 1,
+  "testData": {
+    "users": [
+      {
+        "email": "prod-admin@example.com",
+        "password": "prod123",
+        "name": "Production Admin",
+        "role": "admin"
+      }
+    ],
+    "products": [
+      {
+        "name": "Production Product 1",
+        "description": "Production test product",
+        "price": 199.99,
+        "category": "Books",
+        "inStock": true
+      }
+    ]
+  }
+}

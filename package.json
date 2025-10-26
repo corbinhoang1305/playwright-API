@@ -1,0 +1,52 @@
+{
+  "name": "api-testing-playwright",
+  "version": "1.0.0",
+  "description": "Professional API Testing Framework with Playwright and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:api": "playwright test --grep @api",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:performance": "playwright test --grep @performance",
+    "test:parallel": "playwright test --workers=4",
+    "test:report": "playwright show-report",
+    "test:codegen": "playwright codegen",
+    "lint": "eslint . --ext .ts,.js",
+    "lint:fix": "eslint . --ext .ts,.js --fix",
+    "type-check": "tsc --noEmit",
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "api-testing",
+    "playwright",
+    "typescript",
+    "automation",
+    "testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "allure-commandline": "^2.20.0",
+    "allure-playwright": "^2.10.0",
+    "dotenv": "^16.0.0",
+    "eslint": "^8.0.0",
+    "faker": "^6.6.6",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "axios": "^1.5.0",
+    "moment": "^2.29.0"
+  }
+}
